@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T19:08:19+00:00",
+  "updated_at": "2026-11-28T17:44:11+00:00",
   "data_end_date": "2026-11-27",
   "perf": {
     "2308": {
@@ -1047,42 +1047,42 @@
     {
       "title": "GUC 創意續抱不追高",
       "stance": "分批減碼",
-      "depends": "依據：EP690+EP691 ASIC題材持續發酵，創意已+172.3%，漲幅過大",
-      "checklist": "□ 已獲利者可先減 1/3 鎖利<br>□ 設 20 日線為停利參考<br>□ 觀察 Q4 ASIC 訂單能見度再決定是否回補",
-      "risk": "失準風險：若雲端 CAPEX 續噴可能錯失後段漲幅",
+      "depends": "依據：EP690+EP691+EP692 近期 ASIC 題材續熱，命中 +172%",
+      "checklist": "□ 漲幅超過 150% 先減 1/3<br>□ 設 20 日均線為停利線<br>□ 關注訂單能見度與 CoWoS 產能",
+      "risk": "失準風險：ASIC 需求下修或大客戶轉單將急殺",
       "tier": "opportunity"
     },
     {
-      "title": "台達電跌破支撐",
-      "stance": "立即停損",
-      "depends": "依據：EP691+EP692 散熱題材輪動熄火，台達電-51.3% 已跌破布局成本",
-      "checklist": "□ 未停損者速檢視持股比重<br>□ 跌破季線無量反彈先退場<br>□ 等財報與電源 AI 訂單明朗再評估",
-      "risk": "失準風險：若電源族群重啟輪動，提前出場可能錯過反彈",
+      "title": "台達電部位立即檢討",
+      "stance": "停損或避開",
+      "depends": "依據：EP691 電源題材轉弱，實績 -51.3% 為最大失準",
+      "checklist": "□ 檢視持股成本，跌破季線先砍半<br>□ 不再加碼攤平<br>□ 轉倉至 AI 強勢股",
+      "risk": "失準風險：若 AI 電源訂單回補反彈將錯失",
       "tier": "redline"
     },
     {
-      "title": "世芯-KY 動能轉弱",
-      "stance": "減碼觀察",
-      "depends": "依據：EP690 ASIC 分歧，世芯-KY -12.5%，相對 GUC 明顯弱勢",
-      "checklist": "□ 部位降至 1/2 以下<br>□ 觀察主要客戶訂單是否轉單<br>□ 跌破前低不留情停損",
-      "risk": "失準風險：若新案開案落地，股價可能 V 轉",
+      "title": "AMD、CRWD 美股續強",
+      "stance": "逢回加碼",
+      "depends": "依據：EP690+EP692 AI 與資安題材，命中 +161%/+128%",
+      "checklist": "□ 等待 5-10% 回檔分批進場<br>□ 單檔部位不超過 15%<br>□ 關注財報與 Fed 利率動向",
+      "risk": "失準風險：美股評價過高，科技股輪動恐急修",
+      "tier": "opportunity"
+    },
+    {
+      "title": "旺宏記憶體警示",
+      "stance": "減碼觀望",
+      "depends": "依據：EP691 記憶體循環判斷落空，實績 -40.4%",
+      "checklist": "□ 持股減至 1/3 以下<br>□ 等 NAND 報價止跌再評估<br>□ 改追三星、海力士 ETF",
+      "risk": "失準風險：若記憶體 Q4 反轉將踏空",
+      "tier": "redline"
+    },
+    {
+      "title": "國巨被動元件觀察",
+      "stance": "續抱觀察",
+      "depends": "依據：EP692 被動元件漲價循環，命中 +113%",
+      "checklist": "□ 續抱但不追高<br>□ 跌破 60 日線減碼<br>□ 關注車用與 AI 伺服器拉貨",
+      "risk": "失準風險：漲價題材兌現後進入獲利了結賣壓",
       "tier": "caution"
-    },
-    {
-      "title": "聯發科 AI ASIC 新進場",
-      "stance": "分批加碼",
-      "depends": "依據：EP691+EP692 看好 Google TPU 代工題材，聯發科 +162.0% 動能確立",
-      "checklist": "□ 回測月線分 3 批進場<br>□ 單一持股控制在 15% 以內<br>□ 停損設前波低點 -8%",
-      "risk": "失準風險：ASIC 競爭加劇或 TPU 訂單不如預期恐修正",
-      "tier": "opportunity"
-    },
-    {
-      "title": "CRWD 資安補漲機會",
-      "stance": "觀察進場",
-      "depends": "依據：EP690 NordVPN 資安話題延伸，CrowdStrike +128.5% 動能強",
-      "checklist": "□ 等回測 20 日線再進場<br>□ 關注下次財報 ARR 成長<br>□ 美股部位控制在總資產 10% 內",
-      "risk": "失準風險：SaaS 評價重估或競爭者 Palo Alto 搶單",
-      "tier": "opportunity"
     }
   ]
 }
