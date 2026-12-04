@@ -14,6 +14,14 @@ GitHub `main` is the source of truth; the Mac copy is only a mirror (`git pull` 
    This JSON *is* the 深度摘要: render.py builds the inline `summary`, the `deep` detail pane (`deep.py`), the
    AUTO_UPDATE.md section and the report card from it. Tags: real topics first (the site's 主軸 column shows the
    first three), `📝 whisper 已轉錄（雲端 faster-whisper small）` last, never `⏳ 待 LLM 深度摘要` (render.py drops it).
+3b. **Apply the host's philosophy** — read `tools/watcher/PHILOSOPHY.md`, then append one last element to
+   `sections` in the content JSON: `{"h": "🧭 主委框架套用", "lead": "<his own words on the market, verbatim>", "bullets": [...]}`
+   (`lead` is quote-checked like every lead). First bullet `["盤勢 regime", "A/B/C/D + one line why"]`, then
+   `["#N 框架名", "how this episode used or tested it"]` for each framework the episode triggers (usually 3–8),
+   then `["部位變化", ...]` (his numbers, as said), and `["改觀/矛盾", ...]` when he contradicts an earlier episode.
+   Same quote rules as step 3 (「」 only for his transcript words). It renders through the normal `sections` path,
+   so no code change is needed. If he states a new framework or reverses one, add one dated line to the
+   `演變紀錄` list at the end of PHILOSOPHY.md (append only).
 4. **Verify** — `python3 tools/watcher/verify_quotes.py tools/watcher/content/EP<N>.json` (exit 1 if any quote < 0.4),
    and `--text <file> <EPs>` for watchlist/report text you wrote by hand.
 5. **Render** — `python3 tools/watcher/render.py tools/watcher/content/EP<N>.json ... --report-cards cards.html`
