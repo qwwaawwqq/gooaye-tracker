@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:16:50+00:00",
+  "updated_at": "2026-12-05T18:20:45+00:00",
   "data_end_date": "2026-11-27",
   "perf": {
     "2308": {
@@ -1045,44 +1045,44 @@
   },
   "actions": [
     {
-      "title": "GUC 續抱但設移動停利",
+      "title": "GUC 續抱但分批獲利",
       "stance": "分批減碼",
-      "depends": "依據：EP692+EP691 ASIC 題材續熱，GUC 命中 +172%",
-      "checklist": "□ 設 10% 移動停利線<br>□ 分三批獲利了結 1/3<br>□ 觀察 CoWoS 產能新聞",
-      "risk": "失準風險：ASIC 訂單若遭台積產能排擠，獲利恐快速回吐",
+      "depends": "依據：EP692+EP691 節目多次提及ASIC與AI供應鏈熱度",
+      "checklist": "□ 漲幅已達+172%，先出1/3鎖利<br>□ 設20日均線停利防回檔<br>□ 留底倉續抱博CoWoS擴產題材",
+      "risk": "失準風險：ASIC訂單遞延或CoWoS產能釋出不如預期，恐急殺20%以上",
       "tier": "opportunity"
     },
     {
-      "title": "聯發科 ASIC 題材加碼",
+      "title": "聯發科+AMD AI雙主軸",
       "stance": "逢回加碼",
-      "depends": "依據：EP692+EP690 AI 邊緣與車用布局，命中 +162%",
-      "checklist": "□ 回測月線分批進場<br>□ 關注 Q3 財報 ASIC 進度<br>□ 設 8% 停損",
-      "risk": "失準風險：手機旺季不如預期、Google TPU 合作生變",
+      "depends": "依據：EP692+EP690 持續看好AI晶片與邊緣運算放量",
+      "checklist": "□ 聯發科拉回季線分批布局<br>□ AMD等MI350出貨驗證再加碼<br>□ 單一個股控制在部位10%內",
+      "risk": "失準風險：輝達財報若超預期壓縮二線AI股資金動能",
       "tier": "opportunity"
     },
     {
-      "title": "台達電失準！立即檢視部位",
-      "stance": "停損減碼",
-      "depends": "依據：EP691+EP690 電源題材，實際 -51.3% 嚴重失準",
-      "checklist": "□ 當日砍 50% 部位<br>□ 剩餘設 5% 停損<br>□ 轉倉至 GUC 或聯發科",
-      "risk": "失準風險：若 AI 電源訂單回補反彈，恐錯過修復行情",
+      "title": "台達電跌破須停損",
+      "stance": "立即減碼",
+      "depends": "依據：EP691+EP690 節目未再強推電源族群，績效-51%",
+      "checklist": "□ 跌破季線部位砍半<br>□ 觀察Q3毛利率是否回穩<br>□ 資金轉進GUC或聯發科",
+      "risk": "失準風險：若AI電源訂單Q4回補，恐錯過反彈段",
       "tier": "redline"
     },
     {
-      "title": "Broadcom 需提高警覺",
-      "stance": "觀察不加碼",
-      "depends": "依據：EP692 美系 ASIC 討論，AVGO 實際 -20.1%",
-      "checklist": "□ 暫停加碼<br>□ 等財報確認 AI 營收占比<br>□ 跌破季線即出清",
-      "risk": "失準風險：Google TPU 合約續約不確定性拖累評價",
-      "tier": "caution"
+      "title": "旺宏記憶體警戒",
+      "stance": "避開觀望",
+      "depends": "依據：EP692 未提及利基型記憶體題材，績效-40%",
+      "checklist": "□ 現有部位出清<br>□ 待NOR Flash報價連兩月回升再評估<br>□ 改追蹤南亞科、華邦電比價",
+      "risk": "失準風險：任天堂新機拉貨若超預期，股價可能急拉",
+      "tier": "redline"
     },
     {
-      "title": "國巨被動元件順勢續抱",
-      "stance": "持有觀察",
-      "depends": "依據：EP690+EP691 被動元件回溫，命中 +113%",
-      "checklist": "□ 續抱但不加碼<br>□ 關注 MLCC 報價<br>□ 跌破 20 日線減半",
-      "risk": "失準風險：中國同業低價搶單、消費電子需求轉弱",
-      "tier": "opportunity"
+      "title": "國巨被動元件觀察",
+      "stance": "續抱觀察",
+      "depends": "依據：EP691 提及併購綜效與AI伺服器拉貨",
+      "checklist": "□ 持股不加碼，等月營收驗證<br>□ 設前低為停利點<br>□ 關注日系被動元件報價變化",
+      "risk": "失準風險：消費性需求疲弱拖累基本盤，獲利不如預期",
+      "tier": "caution"
     }
   ]
 }
