@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>股癌新集速報 · 2026-12-23 · EP725</title>
+<style>
+  :root{
+    --bg:#0a0e1f; --panel:#131a35; --panel2:#0f1530; --panel3:#1a2348;
+    --ink:#e7ecf7; --ink2:#cdd6f0;
+    --muted:#8b97b5; --line:#1f2a4d;
+    --accent:#7cf2c1; --accent2:#ffb347; --accent3:#9ec5ff;
+    --bull:#22c55e; --bear:#ef4444; --warn:#f59e0b;
+    --us:#a78bfa; --tw:#60a5fa;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:28px 22px 80px}
+  header.top{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:24px}
+  h1{margin:0;font-size:28px;letter-spacing:.5px;font-weight:800}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--muted);font-size:13px;margin-top:6px}
+  .pill{display:inline-block;background:var(--panel);border:1px solid var(--line);
+    color:var(--muted);font-size:12px;padding:4px 10px;border-radius:999px;margin-right:6px;margin-top:8px}
+  .pill.warn{color:var(--warn);border-color:var(--warn)}
+  .pill.live{color:var(--accent);border-color:var(--accent)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;margin-bottom:18px}
+  .card h2{margin:0 0 4px;font-size:20px}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .tag{display:inline-block;background:var(--panel3);border:1px solid var(--line);
+    color:var(--accent3);font-size:12px;padding:3px 10px;border-radius:999px;margin:0 6px 6px 0}
+  .tag.pending{color:var(--warn);border-color:var(--warn)}
+  .tag.done{color:var(--accent);border-color:var(--accent)}
+  .tag.us{color:var(--us);border-color:var(--us)}
+  .tag.tw{color:var(--tw);border-color:var(--tw)}
+  ul{margin:10px 0;padding-left:22px;color:var(--ink2)}
+  li{margin-bottom:8px;line-height:1.65}
+  a{color:var(--accent3)}
+  .note{background:var(--panel2);border-left:3px solid var(--warn);border-radius:0 10px 10px 0;
+    padding:12px 16px;font-size:13.5px;color:var(--ink2);line-height:1.7;margin-top:14px}
+  .note.good{border-left-color:var(--accent)}
+  .footer{color:var(--muted);font-size:12px;margin-top:30px;line-height:1.7}
+  b{color:var(--accent2)}
+  h3.sec{color:var(--accent);font-size:15px;margin:18px 0 6px}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+  th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.55}
+  th{color:var(--muted);font-weight:600;font-size:12px}
+  td{color:var(--ink2)}
+  .pos{color:var(--bull);font-weight:700}
+  .neg{color:var(--bear);font-weight:700}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:12px}
+  .box{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .box h4{margin:0 0 8px;font-size:14px}
+  .box p{margin:0;font-size:12.5px;color:var(--ink2);line-height:1.65}
+  .quote{border-left:3px solid var(--accent);background:var(--panel2);padding:10px 16px;
+    margin:12px 0;font-size:13.5px;color:var(--ink2);line-height:1.7;border-radius:0 10px 10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <h1>股癌新集速報 · <span>EP725</span></h1>
+  <div class="sub">產生時間 2026-12-23（週三）· 涵蓋新集 1 集（EP725 12/23 15:30 發布，51 分）· 前次已入庫至 EP724（12/19）</div>
+  <div>
+    <span class="pill live">✅ 依 whisper 逐字稿（雲端 faster-whisper small 轉錄）＋ Claude 深度摘要</span>
+    <span class="pill">EP725 51 分</span>
+    <span class="pill warn">零過熱訊號 · 主委退到場外；Anthropic 轉為低信仰持有</span>
+    <span class="pill live">103 則引述逐一比對逐字稿</span>
+  </div>
+</header>
+
+<div class="card">
+  <h2>🧭 本集一次看</h2>
+  <ul>
+    <li><b>Anthropic</b>：仍持有，但「像我自己覺得在這個部位上面去設定蠻嚴格的移動停利」，「因為對這家公司的信仰算是蠻低的」；研調原估 ARR 90-95B，「我們現在看起來這個數字是有機會錯誤的」。</li>
+    <li><b>商業模式</b>：「然後其實我現在越來越覺得Frontier Labs他們不是一個很好的生意」；單一功能 SaaS「現在是最容易被AI打爆的」；「我現在反而越來越喜歡巨頭」。</li>
+    <li><b>盤面</b>：「我現在 對盤面的參與 已經很低 我就是 一個 旁觀者的角度」；資金衝 CPE 與網通晶片，「網通的晶片 哇靠 大家 反應真的 超級快」，但「這些籌碼 他不是一個 穩定的籌碼」。</li>
+    <li><b>AI</b>：「我最近 對AI的 信仰值 又 大幅的 增加」——停掉 Claude 訂閱、改買 Grok Ultra 當投資研究助理。</li>
+    <li><b>QA</b>：「當一個東西 已經開始被 全市場都注目到的時候 要注意」；持倉影響家人就降到五成、兩成，「那可能就是適合你的水位」。</li>
+  </ul>
+  <div class="meta" style="margin-top:10px">〔音譯〕待確認：取消 Claude 訂閱潮的名稱、David Sacks 遊說說法、Perplexity Computer（？）、銀行資安事件、5G 類比、Peter Lynch 的標的。開源與民主黨段落為主委個人政治觀點。</div>
+</div>
+
+<div class="card" id="ep725">
+  <h2>🍰 EP725｜「我的 grok bot 總機是小梅」</h2>
+  <div class="meta">2026-12-23（週三）15:30 TPE · 50 分 41 秒（3,041 秒） · 贊助：KÄRCHER 凱馳 蒸輕鬆 SC 3 Deluxe 全能蒸氣清洗機（限時超早鳥 $8,990，折扣碼 gooaye 再折 $100，首批限量 200 台） · <a href="https://player.soundon.fm/p/954689a5-3096-43a4-a80b-7810b219cef3/episodes/819a663c-e784-4af7-9bcb-0f4d80cc5a6b" target="_blank">SoundOn</a> · 逐字稿 85,179 bytes／3,426 段</div>
+  <div>
+    <span class="tag done">★★ Anthropic：仍持有但設嚴格移動停利，「信仰算是蠻低的」</span>
+    <span class="tag done">★★ 主委「對盤面的參與 已經很低」，旁觀者角度</span>
+    <span class="tag done">★★ 台股資金衝 CPE／網通晶片：反應超快，但籌碼不穩</span>
+    <span class="tag done">★ Frontier Labs 不是好生意：算力在別人手上，刀口上舔血</span>
+    <span class="tag done">★ 恐怖平衡：Anthropic 爆炸，美股三四成、台股五六成 AI 部位一起死</span>
+    <span class="tag done">★ 「我現在反而越來越喜歡巨頭」——平滑的權力轉移</span>
+    <span class="tag done">★ Anthropic ARR 研調原估 90-95B，「有機會錯誤」</span>
+    <span class="tag done">★ 多頭選項太少＝「鳥盤會出什麼 出飆股」</span>
+    <span class="tag done">★ 美系網通晶片業者：「你的想像力 太豐富啦」</span>
+    <span class="tag done">★ AI 信仰值大增：停 Claude 訂閱、買 Grok Ultra 當研究助理</span>
+    <span class="tag done">★ 單一功能 SaaS、只交付模型的最危險；要 Domain Knowledge＋垂直整合</span>
+    <span class="tag done">★ QA：全市場注目時要注意回檔，「股價漲完了就是漲完了」</span>
+    <span class="tag done">★ QA：持倉影響家人就降到五成、兩成，找到祥和的水位</span>
+    <span class="tag us">開源立場：反對民主黨人擋 NVIDIA 收購 Hugging Face（主委個人觀點）</span>
+    <span class="tag">QA：淨值回檔要跟 benchmark 比；書單塔雷伯、Howard Marks、Peter Lynch</span>
+    <span class="tag">QA：寶可夢、救護車濫用與重罰、功能性訓練</span>
+    <span class="tag done">📝 whisper 已轉錄（雲端 faster-whisper small）</span>
+  </div>
+  <div class="note good"><b>本集定位</b>　本集＝RSS『EP725 | 🍰』，tagline『我的 grok bot 總機是小梅』，12/21 台股大漲 1,083 點、資安股漲停潮之後錄製（研判 12/22–23 盤前；主委要搭飛機、錄音時間調整），12/23（週三）15:30 發布，KÄRCHER 凱馳贊助。① ★★ Anthropic：美國社群「開始越來越多人加入討伐Anthropic的陣營」，研調原估年底 ARR 90-95B，「我們現在看起來這個數字是有機會錯誤的」；主委仍持有，因 Frontier Labs 只剩它可選，但「像我自己覺得在這個部位上面去設定蠻嚴格的移動停利」，「因為對這家公司的信仰算是蠻低的」；「然後其實我現在越來越覺得Frontier Labs他們不是一個很好的生意」，若爆炸「所以他就是一種恐怖平衡」，最好由巨頭收割，「我現在反而越來越喜歡巨頭」。② ★ 開源立場：主委反對民主黨人擋 NVIDIA 收購 Hugging Face、批評其背後挺 Anthropic 的集中控管路線（個人政治觀點），主張 Open Source／Open Model 應被主推。③ ★★ 盤面：「我現在 對盤面的參與 已經很低」；主流「以台股來講 就是 衛星跟 資安嘛」，但帶不動大盤；這幾天資金衝 CPE 與網通晶片，「網通的晶片 哇靠 大家 反應真的 超級快」，美系從業人員卻說「你的想像力 太豐富啦」；「因為多頭的選項 真的很少」，「鳥盤會出什麼 出飆股」，但「這些籌碼 他不是一個 穩定的籌碼」。④ ★ AI：「我最近 對AI的 信仰值 又 大幅的 增加」，停掉 Claude 訂閱、改買 Grok Ultra；單一功能 SaaS「現在是最容易被AI打爆的」。⑤ QA：PQC 小型股全市場注目時要注意回檔，「股價漲完了就是漲完了」；持倉影響家人就降到五成、兩成；書單、寶可夢、救護車與重罰、訓練。零過熱訊號；基調＝主委幾乎退到場外，對 Anthropic 由 EP723 的用鏟子代表轉為低信仰持有，對網通換機題材提醒籌碼不穩。</div>
+  <h3 class="sec">① ★★ Anthropic：仍持有、設移動停利，但信仰蠻低</h3>
+  <div class="quote">「因為對這家公司的信仰算是蠻低的」</div>
+  <ul>
+    <li><b>★ 討伐聲浪</b>：美國社群「開始越來越多人加入討伐Anthropic的陣營」，主委好奇會不會影響 ARR：研調原估年底 90 到 95B、公司預期 100 多 B，「我們現在看起來這個數字是有機會錯誤的」，「心中其實蠻期待它有大錯誤 即便我們手上還是有Anthropic的持股」。</li>
+    <li><b>★ 為何還持有</b>：類比台積電：「你不一定要喜歡台積電」，但半導體大漲時手上沒有就錯失 Beta；「所以在軟體的配置 因為你現在要去選Frontier Labs 就只有Anthropic」。</li>
+    <li><b>★★ 移動停利</b>：「像我自己覺得在這個部位上面去設定蠻嚴格的移動停利」，而且設好幾個，怕跳空，時間或狀況不對「那我就會立刻離場」。</li>
+    <li><b>★ 不是好生意</b>：「然後其實我現在越來越覺得Frontier Labs他們不是一個很好的生意」——「因為首先算力的資源蠻多是掌握在別人的手上」，別人定價直接影響毛利；還要「他必須要不停的放出一些恐懼言論」並不停擴大投資，「所以我還是覺得這有點那種在刀口上舔血賺錢的味道」。</li>
+    <li><b>★ 恐怖平衡</b>：如果它直接爆炸，就算沒買它、只買大盤，「甚至是你就算只是買大盤 估計你也是一起死」——美股「可能已經有大概三、四成以上是跟AI高度相關的東西」，「那以台股來講應該有到五、六成以上」，「所以他就是一種恐怖平衡」。</li>
+    <li><b>★ 偏好巨頭</b>：最好是 OpenAI 慢慢追上，或交給巨頭（Gemini 等）在後面收割取消訂閱潮的流量，「我現在反而越來越喜歡巨頭」，「也就是說是平滑的權力轉移」。</li>
+  </ul>
+  <h3 class="sec">② ★ 開源立場：Hugging Face 收購案與「集中控管」之爭（主委個人觀點）</h3>
+  <div class="quote">「像是 Open Source 然後跟 Open Model 這個是一定在 後面要算是 被主推的一個東西」</div>
+  <ul>
+    <li><b>Hugging Face</b>：主委早上看到 Warren、Schumer 等民主黨人「他們正在更加用力的去抵制黃仁勳」，反對 NVIDIA 收購 Hugging Face；主委視此結合為開源陣營的「算是一種榮光吧」。</li>
+    <li><b>★ 集中控管</b>：主委批評 Anthropic 的世界觀是「他認為只有他們可以決定 模型是由誰去使用」；並說它「他也是站在巨人的肩膀起來的」，取用了人類與前人的智慧，卻不讓別人取用自己的。</li>
+    <li><b>政治觀察</b>：主委認為美國民主黨「他們在講的東西跟在做的事情 是有很多邏輯打架的地方」，並轉述 David Sacks〔音譯〕指 Anthropic 在國會遊說（未查證）；相較之下「其實我們台灣的政治 相較之下 看起來是 舒服蠻多的」。此段為主委個人政治觀點，不涉投資建議。</li>
+    <li><b>★ 開源論證</b>：「這個世界上最壞的一個狀態 就是只有少部分人有特權」；以車子類比：不能因為可能撞人就「所以你們每個人都不準開車 只有我可以開車」；如果現有模型已符合需求，取消訂閱「就加入這一波吧」。</li>
+  </ul>
+  <h3 class="sec">③ ★★ 盤面：主委退到場外，資金衝 CPE／網通晶片</h3>
+  <div class="quote">「我現在 對盤面的參與 已經很低 我就是 一個 旁觀者的角度」</div>
+  <ul>
+    <li><b>主流</b>：「以台股來講 就是 衛星跟 資安嘛」，美股資安與 Software 也不錯，但這個主軸「比較沒有辦法 帶動 整體大盤」；資安開始產生外溢，上集才剖析過受益環節。</li>
+    <li><b>★★ CPE 與網通晶片</b>：這幾天「台股在漲什麼 CPE嘛」，連網通晶片都上去，「網通的晶片 哇靠 大家 反應真的 超級快」；CPE 是上集換機（WiFi 7／WiFi 8、AES 256）立刻會想到的，網通晶片則「要跳一層思考 才會想到」。</li>
+    <li><b>傳導鏈</b>：主委推演：近期有銀行出事〔音譯〕→ 企業找資服與 SI 業者升級 WiFi、Switch、筆電方案 → 業者或大企業標案轉向台系網通廠 → 庫存與晶片不夠時再向網通晶片公司下單（例：50G PON 也支援 AES 256）。</li>
+    <li><b>★ 想像力太豐富</b>：主委跟美系網通晶片從業人員聊，對方說「你的想像力 太豐富啦」，「在我們看來 是很一般的東西」，本來就往這個方向升級；但「市場就直接 全部 衝進去」。</li>
+    <li><b>★ 鳥盤出飆股</b>：盤面不好、大家有錢但只想買站在多頭的東西，「因為多頭的選項 真的很少」，所以衝進這些東西；「鳥盤會出什麼 出飆股」。長期故事沒問題，但漲了三根五根之後主委「我也不會想」再追〔5G 類比語意不清，見 unresolved〕。</li>
+    <li><b>★★ 籌碼不穩</b>：「他只是反應很快而已」，可能只是市場沒選項才進來，「這些籌碼 他不是一個 穩定的籌碼」；小資金參與還 OK，中大型一檔買兩三百張，被賣時「你會自己 把自己 砸掉」。不過「只要 盤面都 還是有 故事的 存在 都是好的」。</li>
+  </ul>
+  <h3 class="sec">④ ★ AI 信仰值大增：Grok Ultra、模型可攜、垂直整合</h3>
+  <div class="quote">「我最近 對AI的 信仰值 又 大幅的 增加」</div>
+  <ul>
+    <li><b>★ 換訂閱</b>：主委加入取消潮，「Claude的 訂閱 是把它停掉」，但 AI 支出仍持續增加：「在 Grok 這邊 去 買了 它的 Ultra」，加上原方案一年約六萬多到七萬台幣，「我 幹一年付六萬塊 超划算」。</li>
+    <li><b>★ 研究助理</b>：多代理群組可指派各自任務（數字、技術分析、社群八卦）再由一人總結；開店法遵、投資研究、每月營收追蹤推播都很準，等於「所謂的投資研究助理」；紅酒採購（找 Petrus 平替）也是實例。</li>
+    <li><b>測模型的方法</b>：先用自己熟的領域考 AI，「我知道你沒有辦法騙我」，確認準度後才問未知領域；「Garbage Garbage out」。</li>
+    <li><b>★ 模型可攜</b>：主委幾乎無痛從原模型跳走；「Gemini 這波 非常聰明的一點」是直接教用戶把記憶匯出搬家；「雖然有參與它 但 我對它 並沒有很Bullish」，就像當年「我覺得NeoCloud 風險很大」連參與都沒參與。</li>
+    <li><b>★★ 誰最危險</b>：「你還是要有 更多Domain Knowledge」，「越 垂直整合 製造的 會是 越強大的東西」；單一功能 SaaS「現在是最容易被AI打爆的」，同理「你就是專門在 Deliver模型的 你也是非常危險」，要有自己控制的算力並選一個應用領域深耕。</li>
+    <li><b>★ 估值與反思</b>：主委轉述海外券商報告：成長股 rolling PE 自金融海嘯以來首度低於價值股；反問「會不會其實 我選的題材 可能是 不對的」，還是「現在只是 一個 稍微休息的地方呢」；也提醒「會不會我們自己是 一個 Hardcore 用戶」，世界觀被扭曲。</li>
+  </ul>
+  <h3 class="sec">⑤ QA：PQC 小型股、淨值回檔、持倉水位、書單</h3>
+  <div class="quote">「當一個東西 已經開始被 全市場都注目到的時候 要注意」</div>
+  <ul>
+    <li><b>★★ PQC 小型股</b>：聽眾自稱奈米戶、問資金是否轉入網通與 IPC 並問某 PQC 小型股；主委：全市場注目時要注意回檔，資金「這已經轉進一陣子」，「當你注意到一些東西 開始連續跳空漲停的時候」才更要小心；方向與趨勢沒錯，但像記憶體「股價漲完了就是漲完了」。</li>
+    <li><b>★ 10 年線</b>：長期價值線每天慢慢往上，股價卻會噴 100%、跌爆、再噴 200%、跌到「狗都不要」，「所以這條線是絕對沒問題的」；主委也不希望節目被拿去討論喊盤。</li>
+    <li><b>★ 淨值回檔</b>：「7月我的淨值也掉蠻多的」，11 月第二波也掉蠻多、後來有搭到東西還行；盤不好淨值掉是正常的，要跟費半或電子指數這類 benchmark 比，「說大盤可能回20% 他可以回15% 10% 這樣就可能算是蠻厲害的」。</li>
+    <li><b>★★ 持倉水位</b>：交易不順會影響另一半；「你今天是滿倉 你會影響到家人 你就把它變成 就是五成的持倉」，五成還會影響「其實你就變成兩成」，降到很祥和的地方，「那可能就是適合你的水位」；主委自己的生活開銷已與股市無關。</li>
+    <li><b>書單</b>：塔雷伯那兩本；「Howard Marks 也是蠻推薦的」；選股看 Peter Lynch，「Peter Lynch的 選股我一向是非常喜歡」，曾跟單偶像賠光「但我一點都不恨他」。</li>
+    <li><b>其他</b>：Every step counts 聽眾分享；天使寶寶與教養（希望孩子敢表達）；寶可夢烈咬陸鯊；救護車濫用——「我們的民族性 是適合重罰的」；肌力與有氧互不取代，「功能性是非常重要的」。</li>
+  </ul>
+  <h3 class="sec">🧭 主委框架套用</h3>
+  <div class="quote">「因為多頭的選項 真的很少」</div>
+  <ul>
+    <li><b>盤勢 regime</b>：B 區間：主委「對盤面的參與 已經很低」、站在場外；主流資安／衛星帶不動大盤，資金擠進少數題材（CPE、網通晶片）。</li>
+    <li><b>#22 沒牌可打／#30 策略季節</b>：多頭選項少＝「鳥盤會出什麼 出飆股」，資金只是沒得選才進來。</li>
+    <li><b>#65 連阿嬤都知道</b>：奈米戶聽眾要衝 PQC 小型股；「當一個東西 已經開始被 全市場都注目到的時候 要注意」。</li>
+    <li><b>#36 部位大會被流動性鎖住</b>：中大型一檔兩三百張，被賣時「你會自己 把自己 砸掉」。</li>
+    <li><b>#39／#66 移動停利、條件消失才賣</b>：Anthropic 設多道嚴格移動停利，狀況不對就立刻離場。</li>
+    <li><b>#12 發言者動機</b>：政治人物擋 Hugging Face 收購、背後挺 Anthropic；Anthropic 要「不停的放出一些恐懼言論」維持領先。</li>
+    <li><b>#5 營收被拆／商業模式</b>：Frontier Labs 算力在別人手上、毛利受制於人；單一功能 SaaS 與只交付模型的最危險。</li>
+    <li><b>#70／#71 純度與自己的局</b>：Domain Knowledge＋垂直整合才強；用自己熟的領域驗證 AI。</li>
+    <li><b>#61 不影響生活</b>：持倉影響家人就降到五成、兩成，找到祥和的水位。</li>
+    <li><b>#82 接受會錯</b>：反問「會不會其實 我選的題材 可能是 不對的」，還是只是估值休息；淨值回檔要對照 benchmark。</li>
+    <li><b>部位變化</b>：主委自述參與度很低、旁觀（承 EP724 出國前關帳、部位中性）；Anthropic 仍持有但加上嚴格移動停利。</li>
+    <li><b>改觀/矛盾</b>：EP709 稱 Anthropic 是很恐怖（很強）的公司、EP723 列為用鏟子的一方；本集轉為「信仰算是蠻低的」、Frontier Labs「不是一個很好的生意」，偏好巨頭收割。EP724 才提網通換機需求，本集市場已衝進 CPE／網通晶片，主委改提醒籌碼不穩。</li>
+  </ul>
+  <div class="note"><b>市場背景（外部查證，非主委原話）</b>　外部查證：12/21（週一）台股加權指數收 39,520.69 點，大漲 1,083.31 點（+2.82%），成交值約 7,249 億元；資安概念股漲停潮（關貿、精誠、中華資安等）、生技同步走強，資訊服務類股 +7.16% 居冠（中央社、MoneyDJ），與主委所說資安為主流一致；兩篇報導未提 CPE／網通。12/22 收盤本次未查到可靠來源。12/23（週三）中央社標題「台股跌1396.36點」、「終場失守38000點」——本集 15:30 發布前已收盤，但主委未提及，研判錄於 12/22–23 盤前。NVIDIA 於 9 月宣布以約 130 億美元收購 Hugging Face（預計 2027 上半年完成）；12 月 Schumer、Warren 與 Cantwell、Schiff 致函司法部反壟斷部門要求審查，信中稱『Nvidia would become both the owner of the AI marketplace and one of its sellers』（PYMNTS、The Neuron），與主委所述一致。Anthropic ARR 研調數字、David Sacks 指 Anthropic 遊說、成長股 PE 低於價值股均為主委口述，未查證。</div>
+  <div class="meta" style="margin-top:10px">〔音譯〕待確認：「Declod／Decode」研判為美國社群的取消 Claude 訂閱潮〔音譯〕（運動確切名稱未查證）；Anthropic ARR 研調預估 90-95B、公司預期 100 多 B 為主委口述，未查證；「AISL 黃 David Sacks」研判為白宮 AI 主管 David Sacks〔音譯〕；其指 Anthropic 在國會遊說之說為主委轉述，未查證；「Propertyx C C Computer 去使用 M4 被加」語意不清（Perplexity Computer？）〔音譯〕，未入引號；「最近的台股不是有蠻多銀行開始爆炸嗎」研判為銀行資安事件（被駭）〔音譯〕，主委未點名、未查證；「2020 8／2020 9 可以設 5G」與「Gm」的類比語意不清〔音譯〕，只取「長期故事沒問題、但數字怪怪的不追」的意思；Peter Lynch「突然跑去買一個 Carol Prakter 那個整股」〔音譯〕，標的名稱未查證；成長股 rolling PE 自金融海嘯後首度低於價值股：主委轉述海外券商報告，未查證；ANT 入 stocks 因主委自述仍持有 Anthropic 並設移動停利（持股自述、信仰蠻低，非推薦）；巨頭（Gemini 等）與 Grok 為主委看法／產品使用心得，未點代號、未入 stocks</div>
+</div>
+
+
+<div class="card">
+  <h2>🎯 Watchlist 更新（套用 100 集回測方法論 · 截至 2026/12/23）</h2>
+  <div class="meta">新增 2 · 色帶移動 1 · 星等變動 2 · 補註 2 · 零過熱訊號（何時撤退維持 🟡）</div>
+  <h3 class="sec">🆕 新增</h3>
+  <ul>
+    <li><b>🔴 Frontier Labs／單一功能 SaaS 商業模式風險 ⭐⭐⭐⭐</b>：算力在別人手上、模型無痛遷移；單點 SaaS 與只交付模型的最危險，垂直整合與 Domain Knowledge 才強。</li>
+    <li><b>🟠 巨頭收割 AI 應用流量 ⭐⭐⭐</b>：「我現在反而越來越喜歡巨頭」，Gemini 教用戶匯出記憶搬家；無代號，觀察清單。</li>
+  </ul>
+  <h3 class="sec">🔀 色帶與星等</h3>
+  <ul>
+    <li><b>ANT Anthropic 🟢→🟡、⭐⭐⭐⭐→⭐⭐⭐</b>：主委反向立場，「因為對這家公司的信仰算是蠻低的」，已持有者設移動停利、新資金不追。</li>
+    <li><b>🔼 🟠 網通／PQC 換機 ⭐⭐⭐→⭐⭐⭐⭐</b>：連兩集提及、市場已衝 CPE／網通晶片；仍留 🟠，因主委自己打折（籌碼不穩、業內說「你的想像力 太豐富啦」）。</li>
+  </ul>
+  <h3 class="sec">🔁 補註（評級不變）</h3>
+  <ul>
+    <li><b>🟠 用鏟子的 AI 應用端</b>：清單中的 ANT 降為低信仰持有，主委改偏好巨頭。<b>🟡 資安避風港</b>：台股主流仍是衛星與資安，但帶不動大盤。</li>
+    <li><b>📊 部位配置</b>：主委參與度很低、旁觀；持倉影響家人就降到五成、兩成。</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>📈 市場背景（外部查證）</h2>
+  <table>
+    <thead><tr><th>日期</th><th>事件</th><th>重點</th></tr></thead>
+    <tbody>
+      <tr><td>12/21（一）</td><td>台股</td><td>加權指數收 39,520.69 點，大漲 1,083.31 點（+2.82%），成交值約 7,249 億元；資安概念股漲停潮、生技走強，資訊服務類股 +7.16% 居冠（<a href="https://www.cna.com.tw/news/afe/202612210125.aspx" target="_blank">中央社</a>、<a href="https://m.moneydj.com/news/headlines/674a89f7-655a-4f6a-b3a0-046e8f382385" target="_blank">MoneyDJ</a>）。報導未提 CPE／網通。</td></tr>
+      <tr><td>12/22（二）</td><td>台股</td><td>本次未查到收盤的可靠來源。</td></tr>
+      <tr><td>12/23（三）</td><td>台股</td><td>中央社標題：台股跌 1,396.36 點、終場失守 38,000 點。本集 15:30 發布前已收盤，但主委未提及，研判錄於 12/22–23 盤前。</td></tr>
+      <tr><td>9 月／12 月</td><td>NVIDIA × Hugging Face</td><td>NVIDIA 9 月宣布以約 130 億美元收購 Hugging Face（預計 2027 上半年完成）；12 月 Schumer、Warren 與 Cantwell、Schiff 致函司法部要求審查，信中稱『Nvidia would become both the owner of the AI marketplace and one of its sellers』（<a href="https://www.pymnts.com/cpi-posts/democrats-press-doj-on-nvidias-13b-hugging-face-buy/" target="_blank">PYMNTS</a>、<a href="https://www.theneuron.ai/news/hugging-face-ceo-pushes-back-as-democrats-take-aim-at-nvidia-acquisition/" target="_blank">The Neuron</a>）。</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="footer">
+  本報告於 2026-12-23 由雲端排程產生。內容全部依 whisper 逐字稿（faster-whisper small int8，雲端單次轉錄，逐字稿存 <code>transcripts/EP725.txt</code>；第一次轉錄因兩個程序同時寫入而損壞，已丟棄重轉）；「」引述已以 difflib 比對逐字稿（全數 ≥0.9），引號內僅修正 whisper 明顯誤字（如 Amphlopik→Anthropic、刀口上填寫→刀口上舔血、治安→資安、衛生→衛星、標古→飆股、進職→淨值、Grogg→Grok）。<br>
+  ⚠️ whisper small 對英文專有名詞、人名與數字辨識較差，標〔音譯〕者為判讀。開源與美國政治段落為主委個人觀點，僅作紀錄。<br>
+  ⚠️ 本報告不構成投資建議；主持人本人也多次強調不要亂跟單。
+</div>
+
+</div>
+</body>
+</html>
