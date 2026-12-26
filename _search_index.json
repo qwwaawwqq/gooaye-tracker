@@ -137885,13 +137885,38 @@
     "type": "stock",
     "id": "stock2492",
     "title": "2492 華新科",
-    "text": "2492 華新科 hit",
+    "text": "2492 華新科 partial",
     "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-2492.html",
     "tokens": [
       "2492",
       "華",
       "新",
       "科"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stock6285",
+    "title": "6285 啟碁",
+    "text": "6285 啟碁 pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-6285.html",
+    "tokens": [
+      "6285",
+      "啟",
+      "碁"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stock5469",
+    "title": "5469 瀚宇博",
+    "text": "5469 瀚宇博 pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-5469.html",
+    "tokens": [
+      "5469",
+      "瀚",
+      "宇",
+      "博"
     ]
   },
   {
@@ -137904,6 +137929,29 @@
       "2375",
       "凱",
       "美"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stockQCOM",
+    "title": "QCOM Qualcomm",
+    "text": "QCOM Qualcomm pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-QCOM.html",
+    "tokens": [
+      "QCOM",
+      "Qualcomm"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stock3036",
+    "title": "3036 文曄",
+    "text": "3036 文曄 pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-3036.html",
+    "tokens": [
+      "3036",
+      "文",
+      "曄"
     ]
   },
   {
@@ -137932,26 +137980,13 @@
   },
   {
     "type": "stock",
-    "id": "stock5469",
-    "title": "5469 瀚宇博",
-    "text": "5469 瀚宇博 pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-5469.html",
+    "id": "stockFORM",
+    "title": "FORM FormFactor",
+    "text": "FORM FormFactor pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-FORM.html",
     "tokens": [
-      "5469",
-      "瀚",
-      "宇",
-      "博"
-    ]
-  },
-  {
-    "type": "stock",
-    "id": "stockQCOM",
-    "title": "QCOM Qualcomm",
-    "text": "QCOM Qualcomm pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-QCOM.html",
-    "tokens": [
-      "QCOM",
-      "Qualcomm"
+      "FORM",
+      "FormFactor"
     ]
   },
   {
@@ -137969,37 +138004,14 @@
   },
   {
     "type": "stock",
-    "id": "stock3036",
-    "title": "3036 文曄",
-    "text": "3036 文曄 pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-3036.html",
+    "id": "stockVPG",
+    "title": "VPG Vishay Precision",
+    "text": "VPG Vishay Precision pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-VPG.html",
     "tokens": [
-      "3036",
-      "文",
-      "曄"
-    ]
-  },
-  {
-    "type": "stock",
-    "id": "stockFORM",
-    "title": "FORM FormFactor",
-    "text": "FORM FormFactor pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-FORM.html",
-    "tokens": [
-      "FORM",
-      "FormFactor"
-    ]
-  },
-  {
-    "type": "stock",
-    "id": "stock6285",
-    "title": "6285 啟碁",
-    "text": "6285 啟碁 pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-6285.html",
-    "tokens": [
-      "6285",
-      "啟",
-      "碁"
+      "VPG",
+      "Vishay",
+      "Precision"
     ]
   },
   {
@@ -138013,29 +138025,6 @@
       "台",
       "達",
       "電"
-    ]
-  },
-  {
-    "type": "stock",
-    "id": "stockVPG",
-    "title": "VPG Vishay Precision",
-    "text": "VPG Vishay Precision pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-VPG.html",
-    "tokens": [
-      "VPG",
-      "Vishay",
-      "Precision"
-    ]
-  },
-  {
-    "type": "stock",
-    "id": "stockTEAM",
-    "title": "TEAM Atlassian",
-    "text": "TEAM Atlassian pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-TEAM.html",
-    "tokens": [
-      "TEAM",
-      "Atlassian"
     ]
   },
   {
@@ -138073,9 +138062,20 @@
   },
   {
     "type": "stock",
+    "id": "stockTEAM",
+    "title": "TEAM Atlassian",
+    "text": "TEAM Atlassian pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-TEAM.html",
+    "tokens": [
+      "TEAM",
+      "Atlassian"
+    ]
+  },
+  {
+    "type": "stock",
     "id": "stockCRM",
     "title": "CRM Salesforce",
-    "text": "CRM Salesforce hit",
+    "text": "CRM Salesforce miss",
     "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-CRM.html",
     "tokens": [
       "CRM",
@@ -138084,9 +138084,20 @@
   },
   {
     "type": "stock",
+    "id": "stockADBE",
+    "title": "ADBE Adobe",
+    "text": "ADBE Adobe hit",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-ADBE.html",
+    "tokens": [
+      "ADBE",
+      "Adobe"
+    ]
+  },
+  {
+    "type": "stock",
     "id": "stockNVDA",
     "title": "NVDA NVIDIA",
-    "text": "NVDA NVIDIA partial",
+    "text": "NVDA NVIDIA miss",
     "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-NVDA.html",
     "tokens": [
       "NVDA",
@@ -138095,13 +138106,13 @@
   },
   {
     "type": "stock",
-    "id": "stockADBE",
-    "title": "ADBE Adobe",
-    "text": "ADBE Adobe partial",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-ADBE.html",
+    "id": "stockMETA",
+    "title": "META Meta",
+    "text": "META Meta partial",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-META.html",
     "tokens": [
-      "ADBE",
-      "Adobe"
+      "META",
+      "Meta"
     ]
   },
   {
@@ -138114,17 +138125,6 @@
       "6531",
       "愛",
       "普"
-    ]
-  },
-  {
-    "type": "stock",
-    "id": "stockMETA",
-    "title": "META Meta",
-    "text": "META Meta miss",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-META.html",
-    "tokens": [
-      "META",
-      "Meta"
     ]
   },
   {
@@ -138143,7 +138143,7 @@
     "type": "stock",
     "id": "stock3661",
     "title": "3661 世芯-KY",
-    "text": "3661 世芯-KY miss",
+    "text": "3661 世芯-KY partial",
     "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-3661.html",
     "tokens": [
       "3661",
@@ -138193,7 +138193,7 @@
     "type": "stock",
     "id": "stock2330",
     "title": "2330 台積電",
-    "text": "2330 台積電 hit",
+    "text": "2330 台積電 partial",
     "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-2330.html",
     "tokens": [
       "2330",
@@ -138215,18 +138215,6 @@
   },
   {
     "type": "stock",
-    "id": "stock2327",
-    "title": "2327 國巨",
-    "text": "2327 國巨 hit",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-2327.html",
-    "tokens": [
-      "2327",
-      "國",
-      "巨"
-    ]
-  },
-  {
-    "type": "stock",
     "id": "stockAMZN",
     "title": "AMZN Amazon",
     "text": "AMZN Amazon partial",
@@ -138238,9 +138226,21 @@
   },
   {
     "type": "stock",
+    "id": "stock2327",
+    "title": "2327 國巨",
+    "text": "2327 國巨 partial",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-2327.html",
+    "tokens": [
+      "2327",
+      "國",
+      "巨"
+    ]
+  },
+  {
+    "type": "stock",
     "id": "stockINTC",
     "title": "INTC Intel",
-    "text": "INTC Intel hit",
+    "text": "INTC Intel miss",
     "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-INTC.html",
     "tokens": [
       "INTC",
@@ -138282,17 +138282,6 @@
   },
   {
     "type": "stock",
-    "id": "stockON",
-    "title": "ON ON",
-    "text": "ON ON pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/-ON.html",
-    "tokens": [
-      "ON",
-      "ON"
-    ]
-  },
-  {
-    "type": "stock",
     "id": "stockMRVL",
     "title": "MRVL MRVL",
     "text": "MRVL MRVL pending",
@@ -138300,6 +138289,17 @@
     "tokens": [
       "MRVL",
       "MRVL"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stockON",
+    "title": "ON ON",
+    "text": "ON ON pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/-ON.html",
+    "tokens": [
+      "ON",
+      "ON"
     ]
   }
 ]
