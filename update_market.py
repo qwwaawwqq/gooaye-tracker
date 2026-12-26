@@ -136,7 +136,9 @@ def fetch_perf(symbol: str, start_date: str) -> dict | None:
     # add 1-month lookback for OTC stocks that may have sparse data
     fetch_start = (start_dt - timedelta(days=4)).strftime("%Y-%m-%d")
     try:
-        hist = yf.Ticker(symbol).history(start=fetch_start, period="6mo", auto_adjust=False)
+        # Only a start: with a period as well, yfinance stops at start + period, so prices ended six months after
+        # the first mention instead of today.
+        hist = yf.Ticker(symbol).history(start=fetch_start, auto_adjust=False)
     except Exception as e:
         print(f"  [{symbol}] yf error: {e}", file=sys.stderr)
         return None
