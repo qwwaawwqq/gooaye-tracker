@@ -1,6 +1,6 @@
 # Dependencies for the GitHub Actions market job (update_market.py).
 # Episode transcription (faster-whisper) runs in a separate native venv
 # (~/.venvs/whisper) — NOT here. See whisper_cli.py.
-anthropic==2.22.0
+anthropic==2.25.0
 yfinance==1.9.0
 pandas==3.1.2
