@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:00:56+00:00",
+  "updated_at": "2026-12-27T16:30:31+00:00",
   "data_end_date": "2026-12-24",
   "perf": {
     "2308": {
@@ -1068,5 +1068,46 @@
       }
     ]
   },
-  "actions": null
+  "actions": [
+    {
+      "title": "CRWD 資安龍頭續強",
+      "stance": "逢回加碼",
+      "depends": "依據：EP690 NordVPN 贊助段提及全方位數位安全需求升溫，呼應資安股走勢",
+      "checklist": "□ 設定 10% 回檔分批買點<br>□ 關注下次財報 ARR 年增率<br>□ 搭配 NET 做資安雙核心配置",
+      "risk": "失準風險：估值已高，若 SaaS 類股殺本益比將首當其衝",
+      "tier": "opportunity"
+    },
+    {
+      "title": "GUC 創意 ASIC 熱潮",
+      "stance": "分批減碼",
+      "depends": "依據：EP691、EP692 未再主打 ASIC 題材，但個股已漲逾 100%",
+      "checklist": "□ 先出 1/3 鎖利<br>□ 剩餘設 20MA 停利<br>□ 轉倉至落後補漲 2454",
+      "risk": "失準風險：CoWoS 產能若鬆動，ASIC 訂單遞延恐急殺",
+      "tier": "caution"
+    },
+    {
+      "title": "NVDA 漲多拉回警訊",
+      "stance": "停看聽",
+      "depends": "依據：EP692 盤勢呼高呼低描述，對應 NVDA -28.5% 失準回檔",
+      "checklist": "□ 檢視持股比重是否過 30%<br>□ 守不住季線減半<br>□ 等待財報後再決定加減",
+      "risk": "失準風險：AI 資本支出若下修，連動整條供應鏈評價下殺",
+      "tier": "redline"
+    },
+    {
+      "title": "旺宏記憶體落底掙扎",
+      "stance": "避開",
+      "depends": "依據：近三集皆未提及記憶體利多，個股失準 -64.4%",
+      "checklist": "□ 持股立即認賠出場<br>□ 不接刀不猜底<br>□ 轉進強勢 AI 權值",
+      "risk": "失準風險：若 NAND 現貨報價反彈，短線可能出現軋空",
+      "tier": "redline"
+    },
+    {
+      "title": "台啤內需防禦補庫存",
+      "stance": "觀察布局",
+      "depends": "依據：EP692 台啤整集贊助與發票抽 0050 活動，暗示內需消費動能",
+      "checklist": "□ 觀察 9/29 活動後營收變化<br>□ 搭配高息 ETF 配置<br>□ 回測季線不破再進場",
+      "risk": "失準風險：原物料大麥、鋁罐成本上升壓縮毛利",
+      "tier": "opportunity"
+    }
+  ]
 }
