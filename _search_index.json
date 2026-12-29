@@ -137933,17 +137933,6 @@
   },
   {
     "type": "stock",
-    "id": "stockQCOM",
-    "title": "QCOM Qualcomm",
-    "text": "QCOM Qualcomm pending",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-QCOM.html",
-    "tokens": [
-      "QCOM",
-      "Qualcomm"
-    ]
-  },
-  {
-    "type": "stock",
     "id": "stock3036",
     "title": "3036 文曄",
     "text": "3036 文曄 pending",
@@ -137952,6 +137941,17 @@
       "3036",
       "文",
       "曄"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stockQCOM",
+    "title": "QCOM Qualcomm",
+    "text": "QCOM Qualcomm pending",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/us-QCOM.html",
+    "tokens": [
+      "QCOM",
+      "Qualcomm"
     ]
   },
   {
@@ -138141,19 +138141,6 @@
   },
   {
     "type": "stock",
-    "id": "stock3661",
-    "title": "3661 世芯-KY",
-    "text": "3661 世芯-KY partial",
-    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-3661.html",
-    "tokens": [
-      "3661",
-      "世",
-      "芯",
-      "KY"
-    ]
-  },
-  {
-    "type": "stock",
     "id": "stockAVGO",
     "title": "AVGO Broadcom",
     "text": "AVGO Broadcom miss",
@@ -138161,6 +138148,19 @@
     "tokens": [
       "AVGO",
       "Broadcom"
+    ]
+  },
+  {
+    "type": "stock",
+    "id": "stock3661",
+    "title": "3661 世芯-KY",
+    "text": "3661 世芯-KY miss",
+    "url": "https://qwwaawwqq.github.io/gooaye-tracker/stock/tw-3661.html",
+    "tokens": [
+      "3661",
+      "世",
+      "芯",
+      "KY"
     ]
   },
   {
