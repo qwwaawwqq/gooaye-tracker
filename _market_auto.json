@@ -1,165 +1,165 @@
 {
-  "updated_at": "2026-12-31T17:27:58+00:00",
+  "updated_at": "2027-01-01T17:40:11+00:00",
   "data_end_date": "2026-12-31",
   "perf": {
     "2308": {
       "symbol": "2308.TW",
       "start_date": "2026-05-13",
       "start_close": 2165.0,
-      "end_date": "2026-12-30",
-      "end_close": 1090.0,
-      "change_pct": -49.65,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 1115.0,
+      "change_pct": -48.5,
+      "days_elapsed": 232,
       "verdict": "miss"
     },
     "2327": {
       "symbol": "2327.TW",
       "start_date": "2026-04-13",
       "start_close": 303.5,
-      "end_date": "2026-12-30",
-      "end_close": 338.5,
-      "change_pct": 11.53,
-      "days_elapsed": 261,
+      "end_date": "2026-12-31",
+      "end_close": 334.0,
+      "change_pct": 10.05,
+      "days_elapsed": 262,
       "verdict": "partial"
     },
     "2330": {
       "symbol": "2330.TW",
       "start_date": "2026-04-15",
       "start_close": 2080.0,
-      "end_date": "2026-12-30",
-      "end_close": 2175.0,
-      "change_pct": 4.57,
-      "days_elapsed": 259,
+      "end_date": "2026-12-31",
+      "end_close": 2150.0,
+      "change_pct": 3.37,
+      "days_elapsed": 260,
       "verdict": "partial"
     },
     "2337": {
       "symbol": "2337.TW",
       "start_date": "2026-04-29",
       "start_close": 167.0,
-      "end_date": "2026-12-30",
-      "end_close": 61.3,
-      "change_pct": -63.29,
-      "days_elapsed": 245,
+      "end_date": "2026-12-31",
+      "end_close": 60.5,
+      "change_pct": -63.77,
+      "days_elapsed": 246,
       "verdict": "miss"
     },
     "2375": {
       "symbol": "2375.TW",
       "start_date": "2026-05-13",
       "start_close": 96.0,
-      "end_date": "2026-12-30",
-      "end_close": 79.3,
-      "change_pct": -17.4,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 77.5,
+      "change_pct": -19.27,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "2449": {
       "symbol": "2449.TW",
       "start_date": "2026-05-13",
       "start_close": 290.48,
-      "end_date": "2026-12-30",
-      "end_close": 168.0,
-      "change_pct": -42.16,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 170.0,
+      "change_pct": -41.48,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "2454": {
       "symbol": "2454.TW",
       "start_date": "2026-04-15",
       "start_close": 1790.0,
-      "end_date": "2026-12-30",
-      "end_close": 3720.0,
-      "change_pct": 107.82,
-      "days_elapsed": 259,
+      "end_date": "2026-12-31",
+      "end_close": 3740.0,
+      "change_pct": 108.94,
+      "days_elapsed": 260,
       "verdict": "hit"
     },
     "2492": {
       "symbol": "2492.TW",
       "start_date": "2026-05-13",
       "start_close": 200.0,
-      "end_date": "2026-12-30",
-      "end_close": 221.5,
-      "change_pct": 10.75,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 218.0,
+      "change_pct": 9.0,
+      "days_elapsed": 232,
       "verdict": "partial"
     },
     "3036": {
       "symbol": "3036.TW",
       "start_date": "2026-05-13",
       "start_close": 284.0,
-      "end_date": "2026-12-30",
-      "end_close": 207.0,
-      "change_pct": -27.11,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 200.5,
+      "change_pct": -29.4,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "3037": {
       "symbol": "3037.TW",
       "start_date": "2026-05-13",
       "start_close": 892.0,
-      "end_date": "2026-12-30",
-      "end_close": 631.0,
-      "change_pct": -29.26,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 627.0,
+      "change_pct": -29.71,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "3443": {
       "symbol": "3443.TW",
       "start_date": "2026-04-15",
       "start_close": 3070.0,
-      "end_date": "2026-12-30",
-      "end_close": 6855.0,
-      "change_pct": 123.29,
-      "days_elapsed": 259,
+      "end_date": "2026-12-31",
+      "end_close": 6810.0,
+      "change_pct": 121.82,
+      "days_elapsed": 260,
       "verdict": "hit"
     },
     "3661": {
       "symbol": "3661.TW",
       "start_date": "2026-04-27",
       "start_close": 4160.0,
-      "end_date": "2026-12-30",
-      "end_close": 3920.0,
-      "change_pct": -5.77,
-      "days_elapsed": 247,
+      "end_date": "2026-12-31",
+      "end_close": 3965.0,
+      "change_pct": -4.69,
+      "days_elapsed": 248,
       "verdict": "miss"
     },
     "5469": {
       "symbol": "5469.TW",
       "start_date": "2026-05-13",
       "start_close": 81.2,
-      "end_date": "2026-12-30",
-      "end_close": 70.0,
-      "change_pct": -13.79,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 69.8,
+      "change_pct": -14.04,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "6285": {
       "symbol": "6285.TW",
       "start_date": "2026-05-13",
       "start_close": 270.5,
-      "end_date": "2026-12-30",
-      "end_close": 271.5,
-      "change_pct": 0.37,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 288.0,
+      "change_pct": 6.47,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "6531": {
       "symbol": "6531.TW",
       "start_date": "2026-04-29",
       "start_close": 820.0,
-      "end_date": "2026-12-30",
-      "end_close": 428.0,
-      "change_pct": -47.8,
-      "days_elapsed": 245,
+      "end_date": "2026-12-31",
+      "end_close": 410.0,
+      "change_pct": -50.0,
+      "days_elapsed": 246,
       "verdict": "miss"
     },
     "8261": {
       "symbol": "8261.TW",
       "start_date": "2026-05-13",
       "start_close": 132.0,
-      "end_date": "2026-12-30",
-      "end_close": 98.7,
-      "change_pct": -25.23,
-      "days_elapsed": 231,
+      "end_date": "2026-12-31",
+      "end_close": 97.5,
+      "change_pct": -26.14,
+      "days_elapsed": 232,
       "verdict": "pending"
     },
     "INTC": {
@@ -167,8 +167,8 @@
       "start_date": "2026-04-08",
       "start_close": 58.95,
       "end_date": "2026-12-31",
-      "end_close": 55.44,
-      "change_pct": -5.95,
+      "end_close": 55.52,
+      "change_pct": -5.82,
       "days_elapsed": 267,
       "verdict": "miss"
     },
@@ -177,8 +177,8 @@
       "start_date": "2026-04-13",
       "start_close": 246.83,
       "end_date": "2026-12-31",
-      "end_close": 462.14,
-      "change_pct": 87.23,
+      "end_close": 466.37,
+      "change_pct": 88.94,
       "days_elapsed": 262,
       "verdict": "hit"
     },
@@ -187,8 +187,8 @@
       "start_date": "2026-05-04",
       "start_close": 198.48,
       "end_date": "2026-12-31",
-      "end_close": 134.58,
-      "change_pct": -32.19,
+      "end_close": 134.85,
+      "change_pct": -32.06,
       "days_elapsed": 241,
       "verdict": "miss"
     },
@@ -197,8 +197,8 @@
       "start_date": "2026-05-13",
       "start_close": 213.17,
       "end_date": "2026-12-31",
-      "end_close": 157.79,
-      "change_pct": -25.98,
+      "end_close": 158.28,
+      "change_pct": -25.75,
       "days_elapsed": 232,
       "verdict": "pending"
     },
@@ -207,8 +207,8 @@
       "start_date": "2026-05-13",
       "start_close": 99.6,
       "end_date": "2026-12-31",
-      "end_close": 50.38,
-      "change_pct": -49.42,
+      "end_close": 50.64,
+      "change_pct": -49.16,
       "days_elapsed": 232,
       "verdict": "pending"
     },
@@ -217,8 +217,8 @@
       "start_date": "2026-05-13",
       "start_close": 129.31,
       "end_date": "2026-12-31",
-      "end_close": 69.28,
-      "change_pct": -46.42,
+      "end_close": 69.6,
+      "change_pct": -46.18,
       "days_elapsed": 232,
       "verdict": "pending"
     },
@@ -227,8 +227,8 @@
       "start_date": "2026-04-27",
       "start_close": 418.2,
       "end_date": "2026-12-31",
-      "end_close": 386.96,
-      "change_pct": -7.47,
+      "end_close": 386.85,
+      "change_pct": -7.5,
       "days_elapsed": 248,
       "verdict": "miss"
     },
@@ -237,8 +237,8 @@
       "start_date": "2026-05-04",
       "start_close": 146.03,
       "end_date": "2026-12-31",
-      "end_close": 208.4,
-      "change_pct": 42.71,
+      "end_close": 210.54,
+      "change_pct": 44.18,
       "days_elapsed": 241,
       "verdict": "hit"
     },
@@ -247,8 +247,8 @@
       "start_date": "2026-05-04",
       "start_close": 117.31,
       "end_date": "2026-12-31",
-      "end_close": 267.7,
-      "change_pct": 128.2,
+      "end_close": 269.57,
+      "change_pct": 129.79,
       "days_elapsed": 241,
       "verdict": "hit"
     },
@@ -257,8 +257,8 @@
       "start_date": "2026-05-04",
       "start_close": 224.17,
       "end_date": "2026-12-31",
-      "end_close": 407.1,
-      "change_pct": 81.6,
+      "end_close": 410.41,
+      "change_pct": 83.08,
       "days_elapsed": 241,
       "verdict": "hit"
     },
@@ -267,8 +267,8 @@
       "start_date": "2026-05-04",
       "start_close": 93.16,
       "end_date": "2026-12-31",
-      "end_close": 127.24,
-      "change_pct": 36.58,
+      "end_close": 127.77,
+      "change_pct": 37.15,
       "days_elapsed": 241,
       "verdict": "pending"
     },
@@ -277,8 +277,8 @@
       "start_date": "2026-05-04",
       "start_close": 253.96,
       "end_date": "2026-12-31",
-      "end_close": 200.51,
-      "change_pct": -21.05,
+      "end_close": 202.2,
+      "change_pct": -20.38,
       "days_elapsed": 241,
       "verdict": "hit"
     },
@@ -287,8 +287,8 @@
       "start_date": "2026-05-04",
       "start_close": 185.48,
       "end_date": "2026-12-31",
-      "end_close": 151.0,
-      "change_pct": -18.59,
+      "end_close": 152.53,
+      "change_pct": -17.76,
       "days_elapsed": 241,
       "verdict": "miss"
     },
@@ -297,8 +297,8 @@
       "start_date": "2026-04-29",
       "start_close": 669.12,
       "end_date": "2026-12-31",
-      "end_close": 695.03,
-      "change_pct": 3.87,
+      "end_close": 703.13,
+      "change_pct": 5.08,
       "days_elapsed": 246,
       "verdict": "partial"
     },
@@ -307,8 +307,8 @@
       "start_date": "2026-04-13",
       "start_close": 239.89,
       "end_date": "2026-12-31",
-      "end_close": 268.12,
-      "change_pct": 11.77,
+      "end_close": 270.02,
+      "change_pct": 12.56,
       "days_elapsed": 262,
       "verdict": "partial"
     },
@@ -317,8 +317,8 @@
       "start_date": "2026-05-26",
       "start_close": 388.88,
       "end_date": "2026-12-31",
-      "end_close": 278.77,
-      "change_pct": -28.31,
+      "end_close": 281.25,
+      "change_pct": -27.68,
       "days_elapsed": 219,
       "verdict": "pending"
     },
@@ -327,8 +327,8 @@
       "start_date": "2026-05-27",
       "start_close": 440.36,
       "end_date": "2026-12-31",
-      "end_close": 388.95,
-      "change_pct": -11.67,
+      "end_close": 389.99,
+      "change_pct": -11.44,
       "days_elapsed": 218,
       "verdict": "pending"
     },
@@ -337,8 +337,8 @@
       "start_date": "2026-06-03",
       "start_close": 301.65,
       "end_date": "2026-12-31",
-      "end_close": 154.81,
-      "change_pct": -48.68,
+      "end_close": 155.54,
+      "change_pct": -48.44,
       "days_elapsed": 211,
       "verdict": "pending"
     },
@@ -347,8 +347,8 @@
       "start_date": "2026-06-03",
       "start_close": 133.93,
       "end_date": "2026-12-31",
-      "end_close": 64.9,
-      "change_pct": -51.54,
+      "end_close": 65.46,
+      "change_pct": -51.12,
       "days_elapsed": 211,
       "verdict": "pending"
     },
@@ -357,8 +357,8 @@
       "start_date": "2026-06-03",
       "start_close": 241.28,
       "end_date": "2026-12-31",
-      "end_close": 308.85,
-      "change_pct": 28.0,
+      "end_close": 312.8,
+      "change_pct": 29.64,
       "days_elapsed": 211,
       "verdict": "pending"
     }
@@ -371,11 +371,11 @@
         "mkt": "us",
         "stance": "抗 AI",
         "first_ep": 658,
-        "change_pct": 128.2,
+        "change_pct": 129.79,
         "verdict": "hit",
         "start_date": "2026-05-04",
         "end_date": "2026-12-31",
-        "end_close": 267.7
+        "end_close": 269.57
       },
       {
         "code": "3443",
@@ -383,11 +383,11 @@
         "mkt": "tw",
         "stance": "看好",
         "first_ep": 653,
-        "change_pct": 123.29,
+        "change_pct": 121.82,
         "verdict": "hit",
         "start_date": "2026-04-15",
-        "end_date": "2026-12-30",
-        "end_close": 6855.0
+        "end_date": "2026-12-31",
+        "end_close": 6810.0
       },
       {
         "code": "2454",
@@ -395,11 +395,11 @@
         "mkt": "tw",
         "stance": "看好→預期打滿",
         "first_ep": 653,
-        "change_pct": 107.82,
+        "change_pct": 108.94,
         "verdict": "hit",
         "start_date": "2026-04-15",
-        "end_date": "2026-12-30",
-        "end_close": 3720.0
+        "end_date": "2026-12-31",
+        "end_close": 3740.0
       },
       {
         "code": "AMD",
@@ -407,11 +407,11 @@
         "mkt": "us",
         "stance": "看好",
         "first_ep": 652,
-        "change_pct": 87.23,
+        "change_pct": 88.94,
         "verdict": "hit",
         "start_date": "2026-04-13",
         "end_date": "2026-12-31",
-        "end_close": 462.14
+        "end_close": 466.37
       },
       {
         "code": "NET",
@@ -419,11 +419,11 @@
         "mkt": "us",
         "stance": "抗 AI",
         "first_ep": 658,
-        "change_pct": 81.6,
+        "change_pct": 83.08,
         "verdict": "hit",
         "start_date": "2026-05-04",
         "end_date": "2026-12-31",
-        "end_close": 407.1
+        "end_close": 410.41
       }
     ],
     "misses": [
@@ -433,23 +433,11 @@
         "mkt": "tw",
         "stance": "看好",
         "first_ep": 657,
-        "change_pct": -63.29,
+        "change_pct": -63.77,
         "verdict": "miss",
         "start_date": "2026-04-29",
-        "end_date": "2026-12-30",
-        "end_close": 61.3
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "mkt": "tw",
-        "stance": "Power 鏈延伸",
-        "first_ep": 661,
-        "change_pct": -49.65,
-        "verdict": "miss",
-        "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "end_close": 1090.0
+        "end_date": "2026-12-31",
+        "end_close": 60.5
       },
       {
         "code": "6531",
@@ -457,11 +445,23 @@
         "mkt": "tw",
         "stance": "受惠",
         "first_ep": 657,
-        "change_pct": -47.8,
+        "change_pct": -50.0,
         "verdict": "miss",
         "start_date": "2026-04-29",
-        "end_date": "2026-12-30",
-        "end_close": 428.0
+        "end_date": "2026-12-31",
+        "end_close": 410.0
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "mkt": "tw",
+        "stance": "Power 鏈延伸",
+        "first_ep": 661,
+        "change_pct": -48.5,
+        "verdict": "miss",
+        "start_date": "2026-05-13",
+        "end_date": "2026-12-31",
+        "end_close": 1115.0
       },
       {
         "code": "NVDA",
@@ -469,11 +469,11 @@
         "mkt": "us",
         "stance": "底氣足",
         "first_ep": 658,
-        "change_pct": -32.19,
+        "change_pct": -32.06,
         "verdict": "miss",
         "start_date": "2026-05-04",
         "end_date": "2026-12-31",
-        "end_close": 134.58
+        "end_close": 134.85
       },
       {
         "code": "CRM",
@@ -481,27 +481,14 @@
         "mkt": "us",
         "stance": "中性",
         "first_ep": 658,
-        "change_pct": -18.59,
+        "change_pct": -17.76,
         "verdict": "miss",
         "start_date": "2026-05-04",
         "end_date": "2026-12-31",
-        "end_close": 151.0
+        "end_close": 152.53
       }
     ],
-    "flat": [
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "mkt": "tw",
-        "stance": "網通/光通",
-        "first_ep": 661,
-        "change_pct": 0.37,
-        "verdict": "pending",
-        "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "end_close": 271.5
-      }
-    ]
+    "flat": []
   },
   "validation": {
     "total": 36,
@@ -512,7 +499,7 @@
       "pending": 16
     },
     "hit_rate_pct": 35.0,
-    "avg_return_pct": 18.08,
+    "avg_return_pct": 18.32,
     "rows": [
       {
         "code": "2492",
@@ -522,11 +509,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 200.0,
-        "end_close": 221.5,
-        "change_pct": 10.75,
+        "end_close": 218.0,
+        "change_pct": 9.0,
         "verdict": "partial"
       },
       {
@@ -537,11 +524,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 270.5,
-        "end_close": 271.5,
-        "change_pct": 0.37,
+        "end_close": 288.0,
+        "change_pct": 6.47,
         "verdict": "pending"
       },
       {
@@ -552,11 +539,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 81.2,
-        "end_close": 70.0,
-        "change_pct": -13.79,
+        "end_close": 69.8,
+        "change_pct": -14.04,
         "verdict": "pending"
       },
       {
@@ -567,26 +554,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 96.0,
-        "end_close": 79.3,
-        "change_pct": -17.4,
-        "verdict": "pending"
-      },
-      {
-        "code": "8261",
-        "name": "富鼎",
-        "mkt": "tw",
-        "stance": "Power IC",
-        "first_ep": 661,
-        "ep_count": 1,
-        "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
-        "start_close": 132.0,
-        "end_close": 98.7,
-        "change_pct": -25.23,
+        "end_close": 77.5,
+        "change_pct": -19.27,
         "verdict": "pending"
       },
       {
@@ -600,8 +572,23 @@
         "end_date": "2026-12-31",
         "days_elapsed": 232,
         "start_close": 213.17,
-        "end_close": 157.79,
-        "change_pct": -25.98,
+        "end_close": 158.28,
+        "change_pct": -25.75,
+        "verdict": "pending"
+      },
+      {
+        "code": "8261",
+        "name": "富鼎",
+        "mkt": "tw",
+        "stance": "Power IC",
+        "first_ep": 661,
+        "ep_count": 1,
+        "start_date": "2026-05-13",
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
+        "start_close": 132.0,
+        "end_close": 97.5,
+        "change_pct": -26.14,
         "verdict": "pending"
       },
       {
@@ -612,11 +599,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 284.0,
-        "end_close": 207.0,
-        "change_pct": -27.11,
+        "end_close": 200.5,
+        "change_pct": -29.4,
         "verdict": "pending"
       },
       {
@@ -627,11 +614,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 892.0,
-        "end_close": 631.0,
-        "change_pct": -29.26,
+        "end_close": 627.0,
+        "change_pct": -29.71,
         "verdict": "pending"
       },
       {
@@ -642,11 +629,11 @@
         "first_ep": 661,
         "ep_count": 1,
         "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
         "start_close": 290.48,
-        "end_close": 168.0,
-        "change_pct": -42.16,
+        "end_close": 170.0,
+        "change_pct": -41.48,
         "verdict": "pending"
       },
       {
@@ -660,9 +647,24 @@
         "end_date": "2026-12-31",
         "days_elapsed": 232,
         "start_close": 129.31,
-        "end_close": 69.28,
-        "change_pct": -46.42,
+        "end_close": 69.6,
+        "change_pct": -46.18,
         "verdict": "pending"
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "mkt": "tw",
+        "stance": "Power 鏈延伸",
+        "first_ep": 661,
+        "ep_count": 1,
+        "start_date": "2026-05-13",
+        "end_date": "2026-12-31",
+        "days_elapsed": 232,
+        "start_close": 2165.0,
+        "end_close": 1115.0,
+        "change_pct": -48.5,
+        "verdict": "miss"
       },
       {
         "code": "VPG",
@@ -675,24 +677,9 @@
         "end_date": "2026-12-31",
         "days_elapsed": 232,
         "start_close": 99.6,
-        "end_close": 50.38,
-        "change_pct": -49.42,
+        "end_close": 50.64,
+        "change_pct": -49.16,
         "verdict": "pending"
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "mkt": "tw",
-        "stance": "Power 鏈延伸",
-        "first_ep": 661,
-        "ep_count": 1,
-        "start_date": "2026-05-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 231,
-        "start_close": 2165.0,
-        "end_close": 1090.0,
-        "change_pct": -49.65,
-        "verdict": "miss"
       },
       {
         "code": "CRWD",
@@ -705,8 +692,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 117.31,
-        "end_close": 267.7,
-        "change_pct": 128.2,
+        "end_close": 269.57,
+        "change_pct": 129.79,
         "verdict": "hit"
       },
       {
@@ -720,8 +707,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 224.17,
-        "end_close": 407.1,
-        "change_pct": 81.6,
+        "end_close": 410.41,
+        "change_pct": 83.08,
         "verdict": "hit"
       },
       {
@@ -735,8 +722,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 146.03,
-        "end_close": 208.4,
-        "change_pct": 42.71,
+        "end_close": 210.54,
+        "change_pct": 44.18,
         "verdict": "hit"
       },
       {
@@ -750,8 +737,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 93.16,
-        "end_close": 127.24,
-        "change_pct": 36.58,
+        "end_close": 127.77,
+        "change_pct": 37.15,
         "verdict": "pending"
       },
       {
@@ -765,8 +752,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 185.48,
-        "end_close": 151.0,
-        "change_pct": -18.59,
+        "end_close": 152.53,
+        "change_pct": -17.76,
         "verdict": "miss"
       },
       {
@@ -780,8 +767,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 253.96,
-        "end_close": 200.51,
-        "change_pct": -21.05,
+        "end_close": 202.2,
+        "change_pct": -20.38,
         "verdict": "hit"
       },
       {
@@ -795,8 +782,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 241,
         "start_close": 198.48,
-        "end_close": 134.58,
-        "change_pct": -32.19,
+        "end_close": 134.85,
+        "change_pct": -32.06,
         "verdict": "miss"
       },
       {
@@ -810,8 +797,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 246,
         "start_close": 669.12,
-        "end_close": 695.03,
-        "change_pct": 3.87,
+        "end_close": 703.13,
+        "change_pct": 5.08,
         "verdict": "partial"
       },
       {
@@ -822,11 +809,11 @@
         "first_ep": 657,
         "ep_count": 2,
         "start_date": "2026-04-29",
-        "end_date": "2026-12-30",
-        "days_elapsed": 245,
+        "end_date": "2026-12-31",
+        "days_elapsed": 246,
         "start_close": 820.0,
-        "end_close": 428.0,
-        "change_pct": -47.8,
+        "end_close": 410.0,
+        "change_pct": -50.0,
         "verdict": "miss"
       },
       {
@@ -837,11 +824,11 @@
         "first_ep": 657,
         "ep_count": 1,
         "start_date": "2026-04-29",
-        "end_date": "2026-12-30",
-        "days_elapsed": 245,
+        "end_date": "2026-12-31",
+        "days_elapsed": 246,
         "start_close": 167.0,
-        "end_close": 61.3,
-        "change_pct": -63.29,
+        "end_close": 60.5,
+        "change_pct": -63.77,
         "verdict": "miss"
       },
       {
@@ -852,11 +839,11 @@
         "first_ep": 656,
         "ep_count": 2,
         "start_date": "2026-04-27",
-        "end_date": "2026-12-30",
-        "days_elapsed": 247,
+        "end_date": "2026-12-31",
+        "days_elapsed": 248,
         "start_close": 4160.0,
-        "end_close": 3920.0,
-        "change_pct": -5.77,
+        "end_close": 3965.0,
+        "change_pct": -4.69,
         "verdict": "miss"
       },
       {
@@ -870,8 +857,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 248,
         "start_close": 418.2,
-        "end_close": 386.96,
-        "change_pct": -7.47,
+        "end_close": 386.85,
+        "change_pct": -7.5,
         "verdict": "miss"
       },
       {
@@ -882,11 +869,11 @@
         "first_ep": 653,
         "ep_count": 3,
         "start_date": "2026-04-15",
-        "end_date": "2026-12-30",
-        "days_elapsed": 259,
+        "end_date": "2026-12-31",
+        "days_elapsed": 260,
         "start_close": 3070.0,
-        "end_close": 6855.0,
-        "change_pct": 123.29,
+        "end_close": 6810.0,
+        "change_pct": 121.82,
         "verdict": "hit"
       },
       {
@@ -897,11 +884,11 @@
         "first_ep": 653,
         "ep_count": 7,
         "start_date": "2026-04-15",
-        "end_date": "2026-12-30",
-        "days_elapsed": 259,
+        "end_date": "2026-12-31",
+        "days_elapsed": 260,
         "start_close": 1790.0,
-        "end_close": 3720.0,
-        "change_pct": 107.82,
+        "end_close": 3740.0,
+        "change_pct": 108.94,
         "verdict": "hit"
       },
       {
@@ -912,11 +899,11 @@
         "first_ep": 653,
         "ep_count": 8,
         "start_date": "2026-04-15",
-        "end_date": "2026-12-30",
-        "days_elapsed": 259,
+        "end_date": "2026-12-31",
+        "days_elapsed": 260,
         "start_close": 2080.0,
-        "end_close": 2175.0,
-        "change_pct": 4.57,
+        "end_close": 2150.0,
+        "change_pct": 3.37,
         "verdict": "partial"
       },
       {
@@ -930,8 +917,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 262,
         "start_close": 246.83,
-        "end_close": 462.14,
-        "change_pct": 87.23,
+        "end_close": 466.37,
+        "change_pct": 88.94,
         "verdict": "hit"
       },
       {
@@ -945,8 +932,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 262,
         "start_close": 239.89,
-        "end_close": 268.12,
-        "change_pct": 11.77,
+        "end_close": 270.02,
+        "change_pct": 12.56,
         "verdict": "partial"
       },
       {
@@ -957,11 +944,11 @@
         "first_ep": 652,
         "ep_count": 4,
         "start_date": "2026-04-13",
-        "end_date": "2026-12-30",
-        "days_elapsed": 261,
+        "end_date": "2026-12-31",
+        "days_elapsed": 262,
         "start_close": 303.5,
-        "end_close": 338.5,
-        "change_pct": 11.53,
+        "end_close": 334.0,
+        "change_pct": 10.05,
         "verdict": "partial"
       },
       {
@@ -975,8 +962,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 267,
         "start_close": 58.95,
-        "end_close": 55.44,
-        "change_pct": -5.95,
+        "end_close": 55.52,
+        "change_pct": -5.82,
         "verdict": "miss"
       },
       {
@@ -990,8 +977,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 211,
         "start_close": 241.28,
-        "end_close": 308.85,
-        "change_pct": 28.0,
+        "end_close": 312.8,
+        "change_pct": 29.64,
         "verdict": "pending"
       },
       {
@@ -1005,8 +992,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 218,
         "start_close": 440.36,
-        "end_close": 388.95,
-        "change_pct": -11.67,
+        "end_close": 389.99,
+        "change_pct": -11.44,
         "verdict": "pending"
       },
       {
@@ -1020,8 +1007,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 219,
         "start_close": 388.88,
-        "end_close": 278.77,
-        "change_pct": -28.31,
+        "end_close": 281.25,
+        "change_pct": -27.68,
         "verdict": "pending"
       },
       {
@@ -1035,8 +1022,8 @@
         "end_date": "2026-12-31",
         "days_elapsed": 211,
         "start_close": 301.65,
-        "end_close": 154.81,
-        "change_pct": -48.68,
+        "end_close": 155.54,
+        "change_pct": -48.44,
         "verdict": "pending"
       },
       {
@@ -1050,51 +1037,51 @@
         "end_date": "2026-12-31",
         "days_elapsed": 211,
         "start_close": 133.93,
-        "end_close": 64.9,
-        "change_pct": -51.54,
+        "end_close": 65.46,
+        "change_pct": -51.12,
         "verdict": "pending"
       }
     ]
   },
   "actions": [
     {
-      "title": "AI 晶片雙雄續抱",
-      "stance": "加碼",
-      "depends": "依據：EP690+EP691+EP692 持續點名 AI 供應鏈，創意 +123%、聯發科 +107%、AMD +87% 皆驗證趨勢。",
-      "checklist": "□ 檢視 3443/2454/AMD 持股比重是否過度集中<br>□ 設定 15% 移動停利防範急殺<br>□ 關注下季 AI ASIC 訂單能見度",
-      "risk": "失準風險：漲幅已高，若 Hyperscaler Capex 下修恐引發獲利了結賣壓。",
+      "title": "AI 算力雙王續抱",
+      "stance": "續抱/逢低加碼",
+      "depends": "依據：EP690+EP691+EP692 多次提及 AI 資本支出未退燒，CRWD+129.8%、GUC+121.8%、2454+108.9% 印證題材延續",
+      "checklist": "□ CRWD、GUC、2454 持股比例檢視勿過重<br>□ 季報前減碼 1/3 鎖利<br>□ 設 10% 移動停利防急殺",
+      "risk": "失準風險：漲多乖離過大，一次財報不如預期可能回吐 20% 以上",
       "tier": "opportunity"
     },
     {
-      "title": "資安股補漲題材",
-      "stance": "分批進場",
-      "depends": "依據：EP690 NORVPN 業配延伸資安主題，CRWD +128%、NET +81% 印證雲端資安高成長。",
-      "checklist": "□ 比價 CRWD/NET/PANW 本益成長比<br>□ 分 3 批建倉避免追高<br>□ 鎖定 ARR 年增 >25% 個股",
-      "risk": "失準風險：SaaS 評價受利率敏感，若 Fed 鷹派回歸恐壓縮本夢比。",
-      "tier": "opportunity"
-    },
-    {
-      "title": "NVIDIA 回檔警報",
-      "stance": "觀察",
-      "depends": "依據：近 3 集未重點背書 NVDA，股價 -32% 明顯落後 AMD，資金輪動訊號浮現。",
-      "checklist": "□ 檢視法說 Blackwell 出貨進度<br>□ 跌破季線減碼一半<br>□ 觀察 CoWoS 產能是否轉向客製 ASIC",
-      "risk": "失準風險：若 GB200 放量優於預期，錯殺反彈將錯失補漲行情。",
-      "tier": "caution"
-    },
-    {
-      "title": "記憶體與被動元件停損",
-      "stance": "減碼",
-      "depends": "依據：EP690-692 完全未提旺宏、台達電、愛普，三檔分別 -63%、-49%、-47%，趨勢已轉弱。",
-      "checklist": "□ 旺宏 2337 跌破前低立即出清<br>□ 台達電 2308 反彈至月線減碼 1/2<br>□ 愛普 6531 停損設 -10%",
-      "risk": "失準風險：若 HBM 或電源管理突有轉單題材，恐錯過落後補漲。",
+      "title": "NVDA 轉弱須降槓桿",
+      "stance": "減碼/避開追高",
+      "depends": "依據：EP691+EP692 未再強力喊多 NVDA，實績 -32.1% 明顯落後同業 AMD +88.9%",
+      "checklist": "□ 持股降至總部位 10% 以下<br>□ 移除槓桿 ETF 與選擇權<br>□ 觀察 GB200 出貨與資料中心營收再決定回補",
+      "risk": "失準風險：若財報超預期重新噴出，踏空成本高",
       "tier": "redline"
     },
     {
-      "title": "Salesforce 弱勢觀望",
-      "stance": "避開",
-      "depends": "依據：近 3 集未提 CRM，股價 -18.6% 與資安 SaaS 走勢背離，AI Agent 貨幣化進度遭質疑。",
-      "checklist": "□ 暫不建倉等財報<br>□ 觀察 Agentforce ARR 貢獻<br>□ 資金轉進 CRWD/NET 強勢股",
-      "risk": "失準風險：若併購題材或 AI Agent 爆發，低基期反彈力道可能強勁。",
+      "title": "記憶體＋被動元件停損",
+      "stance": "立即停損",
+      "depends": "依據：EP690 前後未再點名旺宏、愛普、台達電，實績 2337 -63.8%、6531 -50%、2308 -48.5% 三檔全面崩跌",
+      "checklist": "□ 無基本面支撐者一次砍出<br>□ 改配置至 0050（呼應 EP692 抽獎哏標的）<br>□ 記錄錯誤避免再攤平",
+      "risk": "失準風險：旺宏若 AI HBM 轉單落地可能 V 轉，但機率低",
+      "tier": "redline"
+    },
+    {
+      "title": "資安雲端新歡",
+      "stance": "分批進場",
+      "depends": "依據：EP691 談數位安全（NORDVPN 業配延伸），CRWD +129.8%、NET +83.1% 驗證資安雲原生趨勢",
+      "checklist": "□ CRWD、NET、ZS 建立三檔小組合<br>□ 單檔不超過 5% 部位<br>□ 跌破 50 日均線砍一半",
+      "risk": "失準風險：SaaS 評價高，利率反彈或 AI 取代敘事會壓縮本益比",
+      "tier": "opportunity"
+    },
+    {
+      "title": "CRM 掉隊需觀察",
+      "stance": "觀察/不加碼",
+      "depends": "依據：EP690-692 未再主打軟體股，CRM -17.8% 落後 SaaS 同業，Agentforce 變現仍待驗證",
+      "checklist": "□ 持股維持不加碼<br>□ 盯 Q3 訂閱成長率是否回到雙位數<br>□ 跌破前低 230 砍出",
+      "risk": "失準風險：AI Agent 營收突然放量，錯失反彈段",
       "tier": "caution"
     }
   ]
